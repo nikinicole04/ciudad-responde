@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Ciudad Responde</title>
+<meta name="description" content="Reporta problemas de tu ciudad con una foto y sigue su atención.">
+<meta name="theme-color" content="#1E56B8">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="apple-touch-icon" href="iconos/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Ciudad Responde">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<header class="top">
+  <div class="top-in">
+    <div class="marca">
+      <svg width="34" height="34" viewBox="0 0 34 34" aria-hidden="true"><rect width="34" height="34" rx="9" fill="#fff" fill-opacity=".18"/><path d="M17 7a7 7 0 0 0-7 7c0 5.2 7 12.5 7 12.5S24 19.2 24 14a7 7 0 0 0-7-7z" fill="#fff"/><circle cx="17" cy="14" r="2.8" fill="#1E56B8"/></svg>
+      <div><b>Ciudad Responde</b><span>Municipio de San Andrés</span></div>
+    </div>
+    <nav class="modo" aria-label="Vista">
+      <a href="#ciudadano" id="modo-ciudadano">Ciudadano</a>
+      <a href="#municipio" id="modo-municipio">Municipio</a>
+    </nav>
+  </div>
+</header>
+<main id="app" tabindex="-1"><div class="cel"><p class="soft">Cargando…</p></div></main>
+<noscript><p style="padding:20px">Para usar Ciudad Responde activa JavaScript.</p></noscript>
+<script src="config.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.min.js"></script>
+<script src="datos.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
